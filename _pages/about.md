@@ -36,9 +36,9 @@ redirect_from:
       <figcaption>Palisades and Eaton fires, 10 Jan 2025. <a href="https://science.nasa.gov/earth/earth-observatory/smoke-streams-from-palisades-and-eaton-fires-153813/">NASA Earth Observatory</a> image by Wanmei Liang, using MODIS data from NASA EOSDIS LANCE and GIBS/Worldview.</figcaption>
     </figure>
     <div>
-      <span class="homepage-project__status homepage-project__status--ongoing">In preparation</span>
+      <span class="homepage-project__status homepage-project__status--review">Under Review</span>
       <h3 id="la-wildfires-title">Spatial Damage and Permit Entry after the 2025 Los Angeles Wildfires</h3>
-      <p class="homepage-project__meta">MSc thesis finalized · Defense planned for Dec 2026 · Journal extension in preparation</p>
+      <p class="homepage-project__meta">MSc thesis finalized · Defense planned for Dec 2026 · Journal manuscript under review</p>
       <p>My MSc thesis examines residential damage in the Eaton and Palisades fires and the timing of first recorded permit applications after the Eaton Fire. It combines spatial and administrative data to study where severe damage coincides with limited early application activity. The journal extension focuses on comparable application milestones across city and county permit systems, with plans to test whether models transfer between the two fires.</p>
       <p><strong>MSc research:</strong> Data integration, spatial and time-to-entry analysis, and thesis writing. Advised by Daniele Oxoli and co-advised by Pan Hui.</p>
       <details class="homepage-project__reference">
