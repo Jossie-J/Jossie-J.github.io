@@ -10,9 +10,9 @@ redirect_from:
 <section id="about" class="homepage-intro" aria-labelledby="about-title">
   <h1 id="about-title"><em>Hi!</em></h1>
   <p>Thanks for stopping by, I’m <strong>Jiaxun Jossie JIANG (蒋佳迅)</strong>.</p>
-  <p>I am an MSc student in <strong>Geoinformatics Engineering at Politecnico di Milano</strong> and a visiting student in <a href="https://panhui.people.ust.hk/">Prof. Pan Hui</a>’s <a href="https://mc2.hkust-gz.edu.cn/people">MC² Lab</a> at <strong>The Hong Kong University of Science and Technology (Guangzhou)</strong>. I work closely with <a href="https://pzhang.cn/">Pu Zhang</a> on social sensing and spatial analysis of environmental policy and urban service requests. My visit began in May 2026 and is scheduled to continue through December 2026.</p>
+  <p>I earned my MSc in <strong>Geoinformatics Engineering</strong> from <strong>Politecnico di Milano</strong>. I am currently a visiting student in <a href="https://panhui.people.ust.hk/">Prof. Pan Hui</a>’s <a href="https://mc2.hkust-gz.edu.cn/people">MC² Lab</a> at <strong>The Hong Kong University of Science and Technology (Guangzhou)</strong>. I work closely with <a href="https://pzhang.cn/">Pu Zhang</a> on social sensing and spatial analysis of environmental policy and urban service requests. My visit began in May 2026 and is scheduled to continue through December 2026.</p>
   <p>My research uses spatial data, digital traces, and administrative records to study how public concerns and urban conditions vary across places. I am interested in connecting computational social science with geospatial analysis to support urban governance and environmental decision-making.</p>
-  <p>I have finalized my master’s thesis on the <strong>2025 Los Angeles wildfires</strong>, supervised by <a href="https://www.dica.polimi.it/en/il-dipartimento/persone/docenti/daniele.oxoli/">Prof. Daniele Oxoli</a> and co-supervised by <a href="https://panhui.people.ust.hk/">Prof. Pan Hui</a>, and plan to defend it in <strong>December 2026</strong>. I received my bachelor’s degree in Computer Science and Technology from Nanning Normal University.</p>
+  <p>My master’s thesis on the <strong>2025 Los Angeles wildfires</strong> was supervised by <a href="https://www.dica.polimi.it/en/il-dipartimento/persone/docenti/daniele.oxoli/">Prof. Daniele Oxoli</a> and co-supervised by <a href="https://panhui.people.ust.hk/">Prof. Pan Hui</a>. I received my bachelor’s degree in Computer Science and Technology from Nanning Normal University.</p>
 </section>
 
 <section id="interests" class="homepage-section" aria-labelledby="interests-title">
@@ -38,7 +38,7 @@ redirect_from:
     <div>
       <span class="homepage-project__status homepage-project__status--review">Under Review</span>
       <h3 id="la-wildfires-title">Spatial Damage and Permit Entry after the 2025 Los Angeles Wildfires</h3>
-      <p class="homepage-project__meta">MSc thesis finalized · Defense planned for Dec 2026 · Journal manuscript under review</p>
+      <p class="homepage-project__meta">MSc thesis defended on December 16, 2026 · Journal manuscript under review</p>
       <p>My MSc thesis examines residential damage in the Eaton and Palisades fires and the timing of first recorded permit applications after the Eaton Fire. It combines spatial and administrative data to study where severe damage coincides with limited early application activity. The journal extension focuses on comparable application milestones across city and county permit systems, with plans to test whether models transfer between the two fires.</p>
       <p><strong>MSc research:</strong> Data integration, spatial and time-to-entry analysis, and thesis writing. Advised by Daniele Oxoli and co-advised by Pan Hui.</p>
       <details class="homepage-project__reference">
@@ -109,8 +109,8 @@ redirect_from:
   <h2 id="news-title">🎉 News</h2>
   <ul class="homepage-news">
     <li>
-      <span class="homepage-news__date">Upcoming · <time datetime="2026-12">Dec 2026</time></span>
-      <span>MSc thesis defense planned at Politecnico di Milano.</span>
+      <time class="homepage-news__date" datetime="2026-12-16">Dec 16, 2026</time>
+      <span>I successfully defended my thesis on the <a href="#la-wildfires">2025 Los Angeles wildfires</a> and received my MSc in Geoinformatics Engineering from Politecnico di Milano.</span>
     </li>
     <li>
       <time class="homepage-news__date" datetime="2026-11">Nov 2026</time>
